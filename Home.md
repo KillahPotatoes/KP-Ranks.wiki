@@ -5,12 +5,12 @@ The following functions are created in the first place to provide mission and/or
 
 All listed function pages contain a small description, arguments list, what they return and at least one example on how to use the function.
 
-* KPR_fnc_addScore
-* KPR_fnc_getInsigniaData
-* KPR_fnc_getPlaytime
-* KPR_fnc_getPlaytimePlain
-* KPR_fnc_getRank
-* KPR_fnc_getRankName
+* [KPR_fnc_addScore](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_addScore)
+* [KPR_fnc_getInsigniaData](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getInsigniaData)
+* [KPR_fnc_getPlaytime](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getPlaytime)
+* [KPR_fnc_getPlaytimePlain](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getPlaytimePlain)
+* [KPR_fnc_getRank](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getRank)
+* [KPR_fnc_getRankName](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getRankName)
 * KPR_fnc_getRankScore
 * KPR_fnc_getRankScoreNext
 * KPR_fnc_getScore
