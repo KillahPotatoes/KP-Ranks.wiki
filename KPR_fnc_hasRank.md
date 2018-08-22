@@ -11,11 +11,11 @@ Returns true if he has and false if the player hasn't or wasn't found.
 
 ### Example
 ```sqf
-// Show "Testman" a hint, if he's at least rank 10
+// Show you that "Testman" is a cool guy, if he's at least rank 10
 {
     if (name player == "Testman") exitWith {
         if ([getPlayerUID _x, 10] call KPR_fnc_hasRank) then {
-            hint "Man, you're a cool guy!";
+            hint "Man, Testman is a cool guy!";
         };
     };
 } forEach (allPlayers - entities "HeadlessClient_F");
