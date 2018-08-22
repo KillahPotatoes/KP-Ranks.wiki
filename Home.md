@@ -11,9 +11,7 @@ All listed function pages contain a small description, arguments list, what they
 * [KPR_fnc_getPlaytimePlain](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getPlaytimePlain)
 * [KPR_fnc_getRank](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getRank)
 * [KPR_fnc_getRankName](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getRankName)
-* KPR_fnc_getRankScore
-* KPR_fnc_getRankScoreNext
-* KPR_fnc_getScore
-* KPR_fnc_hasRank
-* KPR_fnc_setRank
-* KPR_fnc_setScore
+* [KPR_fnc_getRankScore](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getRankScore)
+* [KPR_fnc_getRankScoreNext](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getRankScoreNext)
+* [KPR_fnc_getScore](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_getScore)
+* [KPR_fnc_hasRank](https://github.com/KillahPotatoes/KP-Ranks/wiki/KPR_fnc_hasRank)
