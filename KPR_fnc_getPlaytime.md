@@ -15,7 +15,7 @@ private _playtime = [] call KPR_fnc_getPlaytime;
 // Show the playtime of the player with the name "Testman" as hint
 {
     if (name player == "Testman") exitWith {
-        hint format ["Testman's Playtime is: %1", [] call KPR_fnc_getPlaytime];
+        hint format ["Testman's Playtime is: %1", [getPlayerUID _x] call KPR_fnc_getPlaytime];
     };
 } forEach (allPlayers - entities "HeadlessClient_F");
 ```
