@@ -1,5 +1,7 @@
 # KP Ranks Wiki
 
+Take notice of the [License Summary](https://github.com/KillahPotatoes/KP-Ranks/wiki/License-Summary)
+
 ## Function Library
 The following functions are created in the first place to provide mission and/or content creators an easy way to access and alter values from the mod. For example unlock a feature when someone has a playtime of at least X hours or at least a rank level of Y, increasing a player's score, when he reaches a certain objective or similar use cases.
 
